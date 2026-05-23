@@ -35,6 +35,7 @@ def create_orders_table():
         bigquery.SchemaField("is_delivered",      "BOOLEAN",   mode="NULLABLE"),
         bigquery.SchemaField("event_timestamp",   "TIMESTAMP", mode="REQUIRED"),
         bigquery.SchemaField("processed_at",      "TIMESTAMP", mode="NULLABLE"),
+        bigquery.SchemaField("revenue_tier",      "STRING",    mode="NULLABLE")
     ]
 
     table = bigquery.Table(table_ref, schema=schema)
